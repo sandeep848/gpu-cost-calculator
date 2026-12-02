@@ -1,0 +1,12 @@
+{
+  "name": "gpu-cost-calculator-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone browser-only GPU hosting cost calculator demo",
+  "scripts": {
+    "test": "node tests/calculator.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
